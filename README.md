@@ -1,4 +1,4 @@
-# Markmix Studios
+# Markmix Digital
 
 Welcome to **Markmix Digital** GitHub repository! We are a technology-driven brand dedicated to delivering top-notch digital solutions and creative services.
 
